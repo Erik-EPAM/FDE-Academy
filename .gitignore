@@ -37,3 +37,9 @@ sfca_results.json
 
 # Local environment variables
 .env
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# macOS
+.DS_Store

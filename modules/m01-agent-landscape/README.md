@@ -1,3 +1,7 @@
 # Module 1: Agent Landscape
 
-Notes and the mini benchmark assignment for module 1 go here.
+Overview of the coding agents and how they compare. Assignment: a mini benchmark of agents on a small task.
+
+- `notes.md`: pre-reading, lecture and mentoring notes.
+- `assignment.md`: the mini benchmark task, approach and result.
+- `metrics.md`: time, tokens and defects per task.

@@ -27,6 +27,19 @@ Each week has pre-reading, a lecture, an assignment done with the agent, and a 1
 
 `modules/` has one folder per module with my notes and the assignment.
 
+Project rules for the agent are in [CLAUDE.md](CLAUDE.md). Everything I and the agent change is recorded in [LOG.md](LOG.md).
+
+## Repo layout
+
+| Path | What is there |
+|------|---------------|
+| `CLAUDE.md` | Project memory and rules for Claude Code |
+| `LOG.md` | Worklog of every change to the repo, the org and the local setup |
+| `modules/` | One folder per module: `README.md`, `notes.md`, `assignment.md`, `metrics.md` |
+| `final-project/` | Architect Track final project |
+| `docs/` | Environment setup, architecture decisions (ADRs), references |
+| `.claude/` | Claude Code project settings and slash commands |
+
 ## Toolchain
 
 | Area | Tools |
