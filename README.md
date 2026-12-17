@@ -1,8 +1,12 @@
 # FDE Academy
 
-My working repository for **EPAM FDE University**, a 10-week program on agentic, AI-native software delivery with a Salesforce focus. I'm following the **Architect Track**.
+My working repository for EPAM FDE University, a 10-week program on building Salesforce solutions with coding agents. I'm on the Architect Track.
 
-Everything here is built with coding agents (Claude Code through CodeMie / EPAM DIAL). The rule of the program applies throughout: measure time, tokens and defects, and be able to review and explain everything the agent produced. No production or client data is ever used here.
+The work here is done with Claude Code, run through the CodeMie CLI on EPAM DIAL models. The program rules I follow for every task:
+
+- Log time, tokens and defects.
+- Review everything the agent wrote and be able to explain it.
+- Never use production or client data.
 
 ## Program
 
@@ -17,27 +21,21 @@ Everything here is built with coding agents (Claude Code through CodeMie / EPAM 
 | 7 | AI-Native SDLC | |
 | 7a | Architecture (Architect Track) | |
 | 8 | Autonomy and Guardrails | |
-| — | Final project (Architect Track) | |
+| Final | Final project (Architect Track) | |
 
-Each week follows the same loop: pre-reading, lecture, an agent-driven assignment, and a 1:1 mentoring session.
+Each week has pre-reading, a lecture, an assignment done with the agent, and a 1:1 mentoring session.
 
-## Repository layout
-
-```
-.
-├── README.md
-├── modules/          # One folder per module: notes, assignment, benchmark results
-│   └── m01-agent-landscape/
-└── salesforce/       # Salesforce DX project used for hands-on work (added as the course needs it)
-```
+`modules/` has one folder per module with my notes and the assignment.
 
 ## Toolchain
 
-- **Salesforce:** Developer Edition org with Dev Hub (+ 2GP packaging) enabled, Salesforce CLI (`sf`)
-- **Agent:** Claude Code via CodeMie CLI (`codemie-claude`), models served through EPAM DIAL
-- **MCP servers:** `@salesforce/mcp`, `chrome-devtools-mcp`
-- **Skills:** [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)
-- **Runtime:** Node.js LTS, Python 3, Git
+| Area | Tools |
+|------|-------|
+| Salesforce | Developer Edition org with Dev Hub and 2GP packaging enabled, Salesforce CLI (`sf`) |
+| Agent | Claude Code via CodeMie CLI (`codemie-claude`), models served through EPAM DIAL |
+| MCP servers | `@salesforce/mcp`, `chrome-devtools-mcp` |
+| Skills | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) |
+| Runtime | Node.js LTS, Python 3, Git |
 
 ## Getting started
 
