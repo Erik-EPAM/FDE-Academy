@@ -79,3 +79,9 @@ Entry format:
 - Touched (created): `.claude/settings.json` (permissions), `.claude/commands/log.md` (`/log` command).
 - Commit: "Set up Claude Code project structure and worklog" on main.
 - Time / tokens / defects: ~5 min. Defects: CodeMie could not write `.claude/` (permission guard) and briefly overwrote `.gitignore`, restored before commit.
+
+### 10:22 - Repo root as Obsidian vault
+- What: Made the repo root the Obsidian vault so CLAUDE.md, LOG.md, modules/ and docs/ are visible and editable in Obsidian. Moved `.obsidian/` from the nested `FDE - ACADEMNY/` vault to the root and removed that folder (it only had Obsidian's default `Welcome.md`). Ignored Obsidian per-device state in `.gitignore`. Noted the vault in `CLAUDE.md`.
+- Touched: `.obsidian/` (moved), `FDE - ACADEMNY/` (removed), `.gitignore`, `CLAUDE.md`, `LOG.md`.
+- Commit: "Make repo root the Obsidian vault" on main.
+- Time / tokens / defects: ~3 min. Defects: none.

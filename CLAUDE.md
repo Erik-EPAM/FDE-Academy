@@ -21,6 +21,7 @@
 - `modules/<id>-<name>/`: one folder per module (m01 to m08, m07a). Each has `README.md`, `notes.md`, `assignment.md`, `metrics.md`.
 - `final-project/`: Architect Track final project.
 - `docs/`: `setup.md` (environment), `decisions/` (ADRs), references.
+- `.obsidian/`: Obsidian vault config. The repo root is Erik's Obsidian vault, so notes he edits there are these same files. Do not edit `.obsidian/`.
 - `.claude/settings.json`: shared project permissions. `.claude/commands/`: slash commands (`/log`).
 
 ## Rules (non-negotiable)

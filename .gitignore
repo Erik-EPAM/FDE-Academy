@@ -43,3 +43,8 @@ sfca_results.json
 
 # macOS
 .DS_Store
+
+# Obsidian (repo root is the vault): keep shared config, ignore per-device state
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
