@@ -2,7 +2,9 @@
 
 ## Pre-reading
 
--
+- [[how-claude-code-works]]
+- [[react-paper]]
+- [[building-effective-agents]]
 
 ## Lecture
 

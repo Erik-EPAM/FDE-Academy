@@ -85,3 +85,9 @@ Entry format:
 - Touched: `.obsidian/` (moved), `FDE - ACADEMNY/` (removed), `.gitignore`, `CLAUDE.md`, `LOG.md`.
 - Commit: "Make repo root the Obsidian vault" on main.
 - Time / tokens / defects: ~3 min. Defects: none.
+
+### 11:03 - Module 1 readings in the wiki
+- What: Added one Obsidian note per Module 1 reading (Claude Code docs "How Claude Code works", the ReAct paper, Anthropic's "Building effective agents"), each with source, key ideas, course relevance and wikilinks. Linked them from the m01 README and the pre-reading section of notes.md. Tried CodeMie first (`codemie-claude --task`) but it could not fetch or write because the FDE-Academy workspace is not yet trusted in Claude Code; the session wrote the notes instead.
+- Touched: `modules/m01-agent-landscape/readings/` (3 notes, created), `modules/m01-agent-landscape/README.md`, `modules/m01-agent-landscape/notes.md`, `LOG.md`.
+- Commit: "Add Module 1 readings to the wiki" on main.
+- Time / tokens / defects: ~6 min. Defects: CodeMie blocked by workspace trust (no files written).
